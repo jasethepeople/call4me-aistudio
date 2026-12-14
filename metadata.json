@@ -1,0 +1,6 @@
+{
+  "name": "Call4Me",
+  "description": "Automated call navigation and hold vigil assistant that bridges you in only when a named human answers or an identity check needs you.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
